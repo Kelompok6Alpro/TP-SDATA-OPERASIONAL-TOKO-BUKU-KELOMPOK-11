@@ -1,0 +1,20 @@
+BK001|Laskar Pelangi|89000|45|KAT001-A|Novel karya Andrea Hirata yang menceritakan kisah inspiratif anak-anak dari Belitung
+BK002|Bumi Manusia|95000|50|KAT001-A|Novel sejarah karya Pramoedya Ananta Toer tentang masa kolonial Belanda
+BK003|Perahu Kertas|78000|30|KAT001-A|Novel roman karya Dee Lestari tentang perjalanan cinta dan impian
+BK004|Negeri 5 Menara|85000|38|KAT001-A|Novel inspiratif karya Ahmad Fuadi tentang perjuangan santri meraih mimpi
+BK005|Pulang|92000|35|KAT001-A|Novel karya Leila S. Chudori tentang eksil politik Indonesia
+BK006|Atomic Habits|120000|60|KAT002-C|Buku pengembangan diri tentang cara membangun kebiasaan baik dan menghilangkan yang buruk
+BK007|Rich Dad Poor Dad|115000|55|KAT002-B|Buku finansial tentang perbedaan pola pikir orang kaya dan orang miskin
+BK008|Sapiens|135000|43|KAT002-A|Buku sejarah manusia dari zaman batu hingga era modern
+BK009|Thinking Fast and Slow|145000|38|KAT002-A|Buku psikologi kognitif tentang dua sistem berpikir manusia
+BK010|The Lean Startup|125000|47|KAT002-B|Panduan membangun startup dengan metodologi lean
+BK011|Kamus Besar Bahasa Indonesia|200000|25|KAT003-A|Kamus lengkap bahasa Indonesia terbitan resmi
+BK012|Oxford Dictionary|250000|20|KAT003-A|Kamus bahasa Inggris paling komprehensif
+BK013|Ensiklopedia Anak|180000|30|KAT003-B|Ensiklopedia pengetahuan umum untuk anak-anak
+BK014|Naruto Vol 1|35000|70|KAT001-C|Komik manga tentang ninja muda bernama Naruto
+BK016|Filosofi Teras|98000|52|KAT002-C|Buku tentang filsafat Stoikisme untuk kehidupan modern
+BK017|Harry Potter 1|110000|65|KAT001-A|Novel fantasi tentang penyihir muda di sekolah sihir Hogwarts
+BK018|The 7 Habits|130000|48|KAT002-C|Buku tentang tujuh kebiasaan manusia yang sangat efektif
+BK019|Sejarah Indonesia Modern|165000|28|KAT002-A|Buku sejarah Indonesia dari masa kemerdekaan hingga reformasi
+BK020|Cantik Itu Luka|88000|8|KAT001-A|Novel magis realis karya Eka Kurniawan tentang sejarah Indonesia
+BK021|Sang Pencerah|150000|34|KAT002-A|Sang Pencerah karya Akmal Nasery Basral menceritakan tentang tokoh Ahmad Dahlan yang berjuang melawan kepercayaan mistis dan mengajarkan ajaran Islam yang sebenarnya.

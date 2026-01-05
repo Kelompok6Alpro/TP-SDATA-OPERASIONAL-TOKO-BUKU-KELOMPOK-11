@@ -1,0 +1,10 @@
+KAT001|Fiksi
+KAT002|Non-Fiksi
+KAT001-A|Novel
+KAT001-B|Cerpen
+KAT001-C|Komik
+KAT003|Referensi
+KAT002-A|Pendidikan
+KAT002-B|Bisnis
+KAT002-C|Self-Help
+KAT003-A|Kamus

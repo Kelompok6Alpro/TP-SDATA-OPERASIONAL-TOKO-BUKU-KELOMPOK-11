@@ -1,0 +1,4 @@
+wahyudin|udin|customer|1922327767834528|wahyunara singing cloude|Lebakwangi|Bintuni|01-11-2005|0
+admin|admin|admin||||||0
+kasir|kasir|kasir||||||0
+user|user|customer|3201234567890001|Ahmad Rizki|Jl. Merdeka No. 10|Jakarta|01-01-1995|0
